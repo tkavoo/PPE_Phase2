@@ -1,0 +1,22 @@
+{
+  "coverage_class_id": 2,
+  "coverage_selection": ">25%",
+  "periods": {
+    "et": {
+      "Start": "2001-01-01",
+      "End": "2021-12-01"
+    },
+    "gpp": {
+      "Start": "2001-01-01",
+      "End": "2019-01-01"
+    }
+  },
+  "minimum_valid_fraction": 0.95,
+  "minimum_season_months": 12,
+  "remap_coverage_from_step1": 0.99,
+  "seasonal_evaluation": "monthly values in complete season-years; December assigned to next DJF year",
+  "monthly_bias_support": "fixed cells with complete temporal coverage in all models and references",
+  "seasonal_metric_support": "same cells across seasons, references and models per metric",
+  "positive_change": "improvement",
+  "MBE_sign": "model minus reference"
+}

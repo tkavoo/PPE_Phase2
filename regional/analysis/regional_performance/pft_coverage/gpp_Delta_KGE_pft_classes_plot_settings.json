@@ -1,0 +1,6 @@
+{
+  "variable": "gpp",
+  "metric": "Delta_KGE",
+  "show_iqr": false,
+  "minimum_cells": 1
+}

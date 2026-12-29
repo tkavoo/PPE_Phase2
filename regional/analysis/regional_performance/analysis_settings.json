@@ -1,0 +1,103 @@
+{
+  "periods": {
+    "et": {
+      "GLEAM": {
+        "Start": "1981-01-01",
+        "End": "2024-12-01",
+        "Months": 528
+      },
+      "MODIS": {
+        "Start": "2000-02-01",
+        "End": "2021-12-01",
+        "Months": 263
+      },
+      "FLUXCOM": {
+        "Start": "2001-01-01",
+        "End": "2021-12-01",
+        "Months": 252
+      },
+      "ERA5-Land": {
+        "Start": "1981-01-01",
+        "End": "2025-12-01",
+        "Months": 540
+      }
+    },
+    "gpp": {
+      "AVHRR": {
+        "Start": "1982-01-01",
+        "End": "2019-01-01",
+        "Months": 445
+      },
+      "MODIS": {
+        "Start": "2000-02-01",
+        "End": "2024-12-01",
+        "Months": 299
+      },
+      "FLUXCOM": {
+        "Start": "2001-01-01",
+        "End": "2021-12-01",
+        "Months": 252
+      },
+      "GOSIF": {
+        "Start": "2000-03-01",
+        "End": "2025-12-01",
+        "Months": 310
+      }
+    }
+  },
+  "models": {
+    "LHC0000": "Default",
+    "LHC0626": "NET-optimized",
+    "LHC0443": "BDT-optimized",
+    "LHC0781": "Combined"
+  },
+  "references": {
+    "et": [
+      "GLEAM",
+      "MODIS",
+      "FLUXCOM",
+      "ERA5-Land"
+    ],
+    "gpp": [
+      "AVHRR",
+      "MODIS",
+      "FLUXCOM",
+      "GOSIF"
+    ]
+  },
+  "units": {
+    "et": "mm month$^{-1}$",
+    "gpp": "g C m$^{-2}$ month$^{-1}$"
+  },
+  "minimum_valid_fraction": 0.95,
+  "minimum_months": 24,
+  "remap_coverage": 0.99,
+  "esa_pft_file": "/glade/work/tkavoo/PPE-Phase2/scripts/regional/ecmwf_data/PFT_masks/ESACCI_PFT_NEON_bbox_300m_2020.nc",
+  "conus_shapefile": null,
+  "pft_min_percent": 25.0,
+  "pft_coverage_basis": "ESA CCI clipped fractional tree cover, full-model-cell coverage required",
+  "model_spatial_masks": {
+    "LHC0000": "TREES-NE or TREES-BD > threshold",
+    "LHC0626": "TREES-NE > threshold",
+    "LHC0443": "TREES-BD > threshold",
+    "LHC0781": "TREES-NE or TREES-BD > threshold"
+  },
+  "default_comparison": "optimized minus matched Default on optimized mask; descriptive Default uses union",
+  "remapping": "reference: spherical area overlap; ESA: GDAL average in geographic coordinates (approximate)",
+  "input_conversion": "none; user-supplied monthly totals",
+  "KGE_sd_ddof": 0,
+  "spatial_support": "reference-specific common model support intersected with each PFT mask",
+  "quantiles": "inverse area-weighted empirical CDF",
+  "NRMSE_definition": "RMSE / reference time-series mean, dimensionless, per grid cell",
+  "PBIAS_definition": "100 * (model mean - reference mean) / reference mean; positive is overestimation",
+  "change_direction": "positive is improvement for every saved change",
+  "area_equal_definition": "exactly zero numerical change; no practical-significance threshold",
+  "versions": {
+    "python": "3.12.8",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "xarray": "2025.1.1",
+    "scipy": "1.15.1"
+  },
+  "analysis_code_sha256": "fe0272ade5fd3b7bdf155d48d060d17958d42806739c31d77047fccce61bfe55"
+}

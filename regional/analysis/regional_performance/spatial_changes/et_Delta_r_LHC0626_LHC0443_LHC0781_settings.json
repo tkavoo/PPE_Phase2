@@ -1,0 +1,32 @@
+{
+  "change": "Delta_r",
+  "variables": [
+    "et"
+  ],
+  "models": [
+    "LHC0626",
+    "LHC0443",
+    "LHC0781"
+  ],
+  "references": {
+    "et": [
+      "MODIS",
+      "FLUXCOM",
+      "GLEAM",
+      "ERA5-Land"
+    ]
+  },
+  "symmetric_color_limits": {
+    "et": 0.14374868735640042
+  },
+  "percentile": 98,
+  "extent": [
+    -124.375,
+    -66.875,
+    25.445027351379395,
+    49.005234718322754
+  ],
+  "positive_means": "improvement",
+  "gray_means": "outside evaluated support",
+  "saturation": "values outside color limits retained in maps and summary statistics"
+}

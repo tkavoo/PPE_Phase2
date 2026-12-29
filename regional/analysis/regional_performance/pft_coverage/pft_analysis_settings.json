@@ -1,0 +1,35 @@
+{
+  "selection_labels": {
+    "0": "Full (>0%)",
+    "1": "\u226425%",
+    "2": ">25%",
+    "3": ">50%",
+    "4": ">75%"
+  },
+  "overlapping_selections": true,
+  "full_definition": "finite PFT coverage > 0%",
+  "low_definition": "finite PFT coverage <= 25%, including zero",
+  "missing_coverage": "excluded from every selection",
+  "Class_share_pct_denominator": "all metric-valid cells with known PFT coverage; overlapping shares do not sum to 100%",
+  "coverage_scale": 100,
+  "coverage_basis": "natural vegetation landunit",
+  "coordinate_tolerance_degrees": 0.0001,
+  "remap_coverage": 0.99,
+  "alignment_methods": {
+    "et": {
+      "PFT1": "native grid; coordinate tolerance 1e-4 degrees",
+      "PFT7": "native grid; coordinate tolerance 1e-4 degrees"
+    },
+    "gpp": {
+      "PFT1": "native grid; coordinate tolerance 1e-4 degrees",
+      "PFT7": "native grid; coordinate tolerance 1e-4 degrees"
+    }
+  },
+  "sources": {
+    "PFT1": "/glade/p/cesmdata/cseg/inputdata/lnd/clm2/surfdata_map/surfdata_0.9x1.25_78pfts_TRENDY2018_simyr1700_c180801.nc",
+    "PFT7": "/glade/p/cesmdata/cseg/inputdata/lnd/clm2/surfdata_map/surfdata_0.9x1.25_78pfts_TRENDY2018_simyr1700_c180801.nc"
+  },
+  "grid_matching": "native-grid matching or natural-vegetation-weighted area overlap before classification",
+  "weighting": "evaluated whole-cell spherical area",
+  "interpretation": "spatial association with abundance; not a causal effect or a significance test"
+}

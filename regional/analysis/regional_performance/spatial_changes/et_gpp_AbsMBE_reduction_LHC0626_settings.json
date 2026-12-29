@@ -1,0 +1,38 @@
+{
+  "change": "AbsMBE_reduction",
+  "variables": [
+    "et",
+    "gpp"
+  ],
+  "models": [
+    "LHC0626"
+  ],
+  "references": {
+    "et": [
+      "GLEAM",
+      "ERA5-Land",
+      "MODIS",
+      "FLUXCOM"
+    ],
+    "gpp": [
+      "AVHRR",
+      "MODIS",
+      "FLUXCOM",
+      "GOSIF"
+    ]
+  },
+  "symmetric_color_limits": {
+    "et": 9.231188521143933,
+    "gpp": 32.89770869729846
+  },
+  "percentile": 98,
+  "extent": [
+    -124.375,
+    -66.875,
+    25.445027351379395,
+    49.005234718322754
+  ],
+  "positive_means": "improvement",
+  "gray_means": "outside evaluated support",
+  "saturation": "values outside color limits retained in maps and summary statistics"
+}

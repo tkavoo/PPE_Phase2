@@ -1,0 +1,273 @@
+Unnamed: 0,param,cat,subcat,color
+7,a_coef,Biophysics,Sensible and latent heat properties,#AE47AA
+8,a_exp,Biophysics,Sensible and latent heat properties,#AE47AA
+9,a_fix,Biogeochemistry,Fixation and Uptake of Nitrogen,#AE7E47
+10,accum_factor,Hydrology,Snow,#4777AE
+212,act25,"Stomatal Conductance &
+Photosynthesis",Photosynthesis,#47AE4B
+11,akc_active,Biogeochemistry,Fixation and Uptake of Nitrogen,#AE7E47
+12,akn_active,Biogeochemistry,Fixation and Uptake of Nitrogen,#AE7E47
+13,aq_sp_yield_min,Hydrology,"Soil hydraulics, evap and runoff",#4777AE
+14,b_fix,Biogeochemistry,Fixation and Uptake of Nitrogen,#AE7E47
+15,baseflow_scalar,Hydrology,"Soil hydraulics, evap and runoff",#4777AE
+224,bdnr,Biogeochemistry,Nitrogen cycle,#AE7E47
+16,boreal_peatfire_c,Fire,Fire,#d5492a
+17,br_mr,Biogeochemistry,Respiration,#AE7E47
+18,br_root,Biogeochemistry,Respiration,#AE7E47
+19,bsw_sf,Hydrology,"Soil hydraulics, evap and runoff",#4777AE
+20,c_fix,Biogeochemistry,Fixation and Uptake of Nitrogen,#AE7E47
+0,C2_liq_Brun89,Hydrology,Snow,#4777AE
+21,cc_dstem,Fire,Fire,#d5492a
+22,cc_leaf,Fire,Fire,#d5492a
+23,cc_lstem,Fire,Fire,#d5492a
+24,cc_other,Fire,Fire,#d5492a
+25,ceta,Hydrology,Snow,#4777AE
+26,ck,"Stomatal Conductance &
+Photosynthesis",Transpiration and water use,#47AE4B
+27,clay_pf,Hydrology,"Soil hydraulics, evap and runoff",#4777AE
+28,cmb_cmplt_fact_cwd,Fire,Fire,#d5492a
+29,cmb_cmplt_fact_litter,Fire,Fire,#d5492a
+222,cn_s1_bgc,Biogeochemistry,Decomposition,#AE7E47
+223,cn_s2_bgc,Biogeochemistry,Decomposition,#AE7E47
+30,cn_s3_bgc,Biogeochemistry,Decomposition,#AE7E47
+31,cp25_yr2000,"Stomatal Conductance &
+Photosynthesis",Photosynthesis,#47AE4B
+32,cpha,"Stomatal Conductance &
+Photosynthesis",Acclimation,#47AE4B
+33,crit_dayl,Biogeochemistry,Phenology,#AE7E47
+34,crit_offset_fdd,Biogeochemistry,Phenology,#AE7E47
+35,crit_offset_swi,Biogeochemistry,Phenology,#AE7E47
+36,crit_onset_gdd_sf,Biogeochemistry,Phenology,#AE7E47
+37,crit_onset_swi,Biogeochemistry,Phenology,#AE7E47
+38,croot_stem,Biogeochemistry,Allocation,#AE7E47
+39,cropfire_a1,Fire,Fire,#d5492a
+40,cryoturb_diffusion_k,Biogeochemistry,Decomposition,#AE7E47
+41,csoilc,Biophysics,Sensible and latent heat properties,#AE47AA
+42,csol_clay,Hydrology,Soil thermal properties,#4777AE
+43,csol_om,Hydrology,Soil thermal properties,#4777AE
+44,csol_sand,Hydrology,Soil thermal properties,#4777AE
+45,cv,Biophysics,Sensible and latent heat properties,#AE47AA
+1,CWD,Biogeochemistry,Decomposition,#AE7E47
+46,d_max,Hydrology,"Soil hydraulics, evap and runoff",#4777AE
+215,dbh,Biophysics,Biomass Heat Storage,#AE47AA
+47,decomp_depth_efolding,Biogeochemistry,Decomposition,#AE7E47
+48,denitrif_nitrateconc_coefficient,Biogeochemistry,Nitrogen cycle,#AE7E47
+49,denitrif_nitrateconc_exponent,Biogeochemistry,Nitrogen cycle,#AE7E47
+50,denitrif_respiration_coefficient,Biogeochemistry,Nitrogen cycle,#AE7E47
+51,denitrif_respiration_exponent,Biogeochemistry,Nitrogen cycle,#AE7E47
+52,displar,Biophysics,Sensible and latent heat properties,#AE47AA
+53,dleaf,Biophysics,Sensible and latent heat properties,#AE47AA
+54,drift_gs,Hydrology,Snow,#4777AE
+55,dsladlai,"Stomatal Conductance &
+Photosynthesis",Leaf Use of Nitrogen for Assimilation,#47AE4B
+56,e_ice,Hydrology,"Soil hydraulics, evap and runoff",#4777AE
+57,ekc_active,Biogeochemistry,Fixation and Uptake of Nitrogen,#AE7E47
+58,ekn_active,Biogeochemistry,Fixation and Uptake of Nitrogen,#AE7E47
+59,enzyme_turnover_daily,"Stomatal Conductance &
+Photosynthesis",Leaf Use of Nitrogen for Assimilation,#47AE4B
+60,eta0_vionnet,Hydrology,Snow,#4777AE
+61,fbw,Biophysics,Biomass Heat Storage,#AE47AA
+62,fd_pft,Fire,Fire,#d5492a
+63,fff,Hydrology,"Soil hydraulics, evap and runoff",#4777AE
+64,flivewd,Biogeochemistry,Allocation,#AE7E47
+213,flnr,"Stomatal Conductance &
+Photosynthesis",Photosynthesis,#47AE4B
+65,fm_droot,Fire,Fire,#d5492a
+225,fm_dstem,Fire,Fire,#d5492a
+66,fm_leaf,Fire,Fire,#d5492a
+67,fm_lroot,Fire,Fire,#d5492a
+68,fm_lstem,Fire,Fire,#d5492a
+69,fm_other,Fire,Fire,#d5492a
+70,fm_root,Fire,Fire,#d5492a
+214,fnitr,"Stomatal Conductance &
+Photosynthesis",Photosynthesis,#47AE4B
+71,fnps,"Stomatal Conductance &
+Photosynthesis",Photosynthesis,#47AE4B
+211,fnr,"Stomatal Conductance &
+Photosynthesis",Photosynthesis,#47AE4B
+2,FR,Biogeochemistry,Phenology,#AE7E47
+72,frac_sat_soil_dsl_init,Hydrology,"Soil hydraulics, evap and runoff",#4777AE
+73,freelivfix_intercept,Biogeochemistry,Nitrogen cycle,#AE7E47
+74,freelivfix_slope_wet,Biogeochemistry,Nitrogen cycle,#AE7E47
+75,froot_leaf,Biogeochemistry,Allocation,#AE7E47
+76,frootcn,Biogeochemistry,Allocation,#AE7E47
+216,frootcn_max,Biogeochemistry,Allocation,#AE7E47
+217,frootcn_min,Biogeochemistry,Allocation,#AE7E47
+77,fsr_pft,Fire,Fire,#d5492a
+78,fstor2tran,Biogeochemistry,Phenology,#AE7E47
+79,fun_cn_flex_a,Biogeochemistry,Fixation and Uptake of Nitrogen,#AE7E47
+80,fun_cn_flex_b,Biogeochemistry,Fixation and Uptake of Nitrogen,#AE7E47
+81,fun_cn_flex_c,Biogeochemistry,Fixation and Uptake of Nitrogen,#AE7E47
+3,FUN_fracfixers,Biogeochemistry,Fixation and Uptake of Nitrogen,#AE7E47
+82,grperc,Biogeochemistry,Respiration,#AE7E47
+83,hksat_sf,Hydrology,"Soil hydraulics, evap and runoff",#4777AE
+84,ignition_efficiency,Fire,Fire,#d5492a
+85,interception_fraction,Biophysics,Sensible and latent heat properties,#AE47AA
+86,jmax25top_sf,"Stomatal Conductance &
+Photosynthesis",Acclimation,#47AE4B
+87,jmaxb0,"Stomatal Conductance &
+Photosynthesis",Leaf Use of Nitrogen for Assimilation,#47AE4B
+88,jmaxb1,"Stomatal Conductance &
+Photosynthesis",Leaf Use of Nitrogen for Assimilation,#47AE4B
+89,jmaxha,"Stomatal Conductance &
+Photosynthesis",Acclimation,#47AE4B
+90,jmaxhd,"Stomatal Conductance &
+Photosynthesis",Acclimation,#47AE4B
+91,jmaxse_sf,"Stomatal Conductance &
+Photosynthesis",Acclimation,#47AE4B
+92,k_nitr_max_perday,Biogeochemistry,Nitrogen cycle,#AE7E47
+94,kc_nonmyc,Biogeochemistry,Fixation and Uptake of Nitrogen,#AE7E47
+93,kc25_coef,"Stomatal Conductance &
+Photosynthesis",Photosynthesis,#47AE4B
+95,kcha,"Stomatal Conductance &
+Photosynthesis",Acclimation,#47AE4B
+4,KCN,Biogeochemistry,Fixation and Uptake of Nitrogen,#AE7E47
+96,kmax,"Stomatal Conductance &
+Photosynthesis",Transpiration and water use,#47AE4B
+97,kn_nonmyc,Biogeochemistry,Fixation and Uptake of Nitrogen,#AE7E47
+98,ko25_coef,"Stomatal Conductance &
+Photosynthesis",Photosynthesis,#47AE4B
+99,koha,"Stomatal Conductance &
+Photosynthesis",Acclimation,#47AE4B
+100,kp25ratio,"Stomatal Conductance &
+Photosynthesis",Photosynthesis,#47AE4B
+101,krmax,"Stomatal Conductance &
+Photosynthesis",Transpiration and water use,#47AE4B
+102,lai_dl,Biophysics,Sensible and latent heat properties,#AE47AA
+103,leaf_long,Biogeochemistry,Phenology,#AE7E47
+104,leafcn,Biogeochemistry,Allocation,#AE7E47
+218,leafcn_max,Biogeochemistry,Allocation,#AE7E47
+219,leafcn_min,Biogeochemistry,Allocation,#AE7E47
+5,LF,Biogeochemistry,Phenology,#AE7E47
+105,lfuel,Fire,Fire,#d5492a
+106,liq_canopy_storage_scalar,Biophysics,Sensible and latent heat properties,#AE47AA
+107,lmr_intercept_atkin,Biogeochemistry,Respiration,#AE7E47
+108,lmrha,"Stomatal Conductance &
+Photosynthesis",Acclimation,#47AE4B
+109,lmrhd,"Stomatal Conductance &
+Photosynthesis",Acclimation,#47AE4B
+110,lmrse,"Stomatal Conductance &
+Photosynthesis",Photosynthesis,#47AE4B
+111,luna_theta_cj,"Stomatal Conductance &
+Photosynthesis",Leaf Use of Nitrogen for Assimilation,#47AE4B
+112,lwtop_ann,Biogeochemistry,Phenology,#AE7E47
+113,max_altdepth_cryoturbation,Biogeochemistry,Decomposition,#AE7E47
+114,max_altmultiplier_cryoturb,Biogeochemistry,Decomposition,#AE7E47
+115,maximum_leaf_wetted_fraction,Biophysics,Sensible and latent heat properties,#AE47AA
+116,maxpsi_hr,Biogeochemistry,Decomposition,#AE7E47
+117,medlynintercept,"Stomatal Conductance &
+Photosynthesis",Transpiration and water use,#47AE4B
+118,medlynslope,"Stomatal Conductance &
+Photosynthesis",Transpiration and water use,#47AE4B
+119,minpsi_hr,Biogeochemistry,Decomposition,#AE7E47
+120,minrelh,"Stomatal Conductance &
+Photosynthesis",Leaf Use of Nitrogen for Assimilation,#47AE4B
+121,mu,Hydrology,"Soil hydraulics, evap and runoff",#4777AE
+122,n_baseflow,Hydrology,"Soil hydraulics, evap and runoff",#4777AE
+123,n_melt_coef,Hydrology,Snow,#4777AE
+124,ndays_off,Biogeochemistry,Phenology,#AE7E47
+125,ndays_on,Biogeochemistry,Phenology,#AE7E47
+126,non_boreal_peatfire_c,Fire,Fire,#d5492a
+127,nstem,Biophysics,Biomass Heat Storage,#AE47AA
+128,occur_hi_gdp_tree,Fire,Fire,#d5492a
+129,om_frac_sf,Hydrology,"Soil hydraulics, evap and runoff",#4777AE
+130,pc,Hydrology,"Soil hydraulics, evap and runoff",#4777AE
+131,pd,Hydrology,Soil thermal properties,#4777AE
+132,perched_baseflow_scalar,Hydrology,"Soil hydraulics, evap and runoff",#4777AE
+133,pot_hmn_ign_counts_alpha,Fire,Fire,#d5492a
+134,prh30,Fire,Fire,#d5492a
+135,psi50,"Stomatal Conductance &
+Photosynthesis",Transpiration and water use,#47AE4B
+6,Q10,Biogeochemistry,Decomposition,#AE7E47
+136,q10_mr,Biogeochemistry,Decomposition,#AE7E47
+137,r_mort,Biogeochemistry,Nitrogen cycle,#AE7E47
+138,relhExp,"Stomatal Conductance &
+Photosynthesis",Leaf Use of Nitrogen for Assimilation,#47AE4B
+220,rf_cwdl2_bgc,Biogeochemistry,Decomposition,#AE7E47
+221,rf_cwdl3_bgc,Biogeochemistry,Decomposition,#AE7E47
+139,rf_l1s1_bgc,Biogeochemistry,Decomposition,#AE7E47
+140,rf_l2s1_bgc,Biogeochemistry,Decomposition,#AE7E47
+141,rf_l3s2_bgc,Biogeochemistry,Decomposition,#AE7E47
+142,rf_s2s1_bgc,Biogeochemistry,Decomposition,#AE7E47
+143,rf_s2s3_bgc,Biogeochemistry,Decomposition,#AE7E47
+144,rf_s3s1_bgc,Biogeochemistry,Decomposition,#AE7E47
+145,rh_hgh,Fire,Fire,#d5492a
+146,rh_low,Fire,Fire,#d5492a
+147,rho_max,Hydrology,Snow,#4777AE
+148,rholnir,Biophysics,Radiation,#AE47AA
+149,rholvis,Biophysics,Radiation,#AE47AA
+150,rhosnir,Biophysics,Radiation,#AE47AA
+151,rhosvis,Biophysics,Radiation,#AE47AA
+152,rootprof_beta,"Stomatal Conductance &
+Photosynthesis",Transpiration and water use,#47AE4B
+153,rstem,Biophysics,Biomass Heat Storage,#AE47AA
+154,s_fix,Biogeochemistry,Fixation and Uptake of Nitrogen,#AE7E47
+155,sand_pf,Hydrology,"Soil hydraulics, evap and runoff",#4777AE
+156,scvng_fct_mlt_sf,Hydrology,Snow,#4777AE
+157,slatop,"Stomatal Conductance &
+Photosynthesis",Leaf Use of Nitrogen for Assimilation,#47AE4B
+158,slopebeta,Hydrology,"Soil hydraulics, evap and runoff",#4777AE
+159,slopemax,Hydrology,"Soil hydraulics, evap and runoff",#4777AE
+160,snow_canopy_storage_scalar,Biophysics,Sensible and latent heat properties,#AE47AA
+161,snowcan_unload_temp_fact,Hydrology,Snow,#4777AE
+162,snowcan_unload_wind_fact,Hydrology,Snow,#4777AE
+163,snw_rds_refrz,Hydrology,Snow,#4777AE
+164,soilpsi_off,Biogeochemistry,Phenology,#AE7E47
+165,soilpsi_on,Biogeochemistry,Phenology,#AE7E47
+166,som_diffus,Biogeochemistry,Decomposition,#AE7E47
+167,ssi,Hydrology,Snow,#4777AE
+168,stem_leaf,Biogeochemistry,Allocation,#AE7E47
+169,sucsat_sf,Hydrology,"Soil hydraulics, evap and runoff",#4777AE
+170,tau_cwd,Biogeochemistry,Decomposition,#AE7E47
+171,tau_l1,Biogeochemistry,Decomposition,#AE7E47
+172,tau_l2_l3,Biogeochemistry,Decomposition,#AE7E47
+173,tau_ref,Hydrology,Snow,#4777AE
+174,tau_s1,Biogeochemistry,Decomposition,#AE7E47
+175,tau_s2,Biogeochemistry,Decomposition,#AE7E47
+176,tau_s3,Biogeochemistry,Decomposition,#AE7E47
+177,taulnir,Biophysics,Radiation,#AE47AA
+178,taulvis,Biophysics,Radiation,#AE47AA
+179,tausnir,Biophysics,Radiation,#AE47AA
+180,tausvis,Biophysics,Radiation,#AE47AA
+181,theta_cj,"Stomatal Conductance &
+Photosynthesis",Photosynthesis,#47AE4B
+182,theta_ip,"Stomatal Conductance &
+Photosynthesis",Photosynthesis,#47AE4B
+183,theta_psii,"Stomatal Conductance &
+Photosynthesis",Photosynthesis,#47AE4B
+184,tkd_clay,Hydrology,Soil thermal properties,#4777AE
+185,tkd_om,Hydrology,Soil thermal properties,#4777AE
+186,tkd_sand,Hydrology,Soil thermal properties,#4777AE
+187,tkm_om,Hydrology,Soil thermal properties,#4777AE
+188,tpu25ratio,"Stomatal Conductance &
+Photosynthesis",Photosynthesis,#47AE4B
+189,tpuha,"Stomatal Conductance &
+Photosynthesis",Acclimation,#47AE4B
+190,tpuhd,"Stomatal Conductance &
+Photosynthesis",Acclimation,#47AE4B
+191,tpuse_sf,"Stomatal Conductance &
+Photosynthesis",Acclimation,#47AE4B
+192,ufuel,Fire,Fire,#d5492a
+193,upplim_destruct_metamorph,Hydrology,Snow,#4777AE
+194,vcmaxha,"Stomatal Conductance &
+Photosynthesis",Acclimation,#47AE4B
+195,vcmaxhd,"Stomatal Conductance &
+Photosynthesis",Acclimation,#47AE4B
+196,vcmaxse_sf,"Stomatal Conductance &
+Photosynthesis",Acclimation,#47AE4B
+197,watsat_sf,Hydrology,"Soil hydraulics, evap and runoff",#4777AE
+198,wc2wjb0,"Stomatal Conductance &
+Photosynthesis",Leaf Use of Nitrogen for Assimilation,#47AE4B
+199,wimp,Hydrology,Snow,#4777AE
+200,wind_min,Biophysics,Sensible and latent heat properties,#AE47AA
+201,wind_snowcompact_fact,Hydrology,Snow,#4777AE
+202,wood_density,Biophysics,Biomass Heat Storage,#AE47AA
+203,xdrdt,Hydrology,Snow,#4777AE
+204,xl,Biophysics,Radiation,#AE47AA
+206,z_dl,Biophysics,Sensible and latent heat properties,#AE47AA
+205,z0mr,Biophysics,Sensible and latent heat properties,#AE47AA
+207,zbedrock_sf,Hydrology,"Soil hydraulics, evap and runoff",#4777AE
+208,zetamaxstable,Biophysics,Sensible and latent heat properties,#AE47AA
+209,zlnd,Biophysics,Sensible and latent heat properties,#AE47AA
+210,zsno,Biophysics,Sensible and latent heat properties,#AE47AA
+211,z0v_Cr,Biophysics,Sensible and latent heat properties,#AE47AA
